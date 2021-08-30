@@ -11,22 +11,26 @@
 <div>
    <h2> Resumen</h2>
 <p align="justify"> La idea del proyecto es crear una plataforma web que permita la comunicación entre usuarios en tiempo real.
-Al tener un objetivo netamente educativo un requisito principal para poder registrarse es el poseer un correo valido con un dominio terminado en edu.co (Para esta primera etapa del proyecto solo se aceptara @mail.escuelaing.edu.co y @escuelaing.edu.co).
-Preguntando en un primer momento si el usuario es profesor o estudiante, creando un perfil con diferentes caracteristicas según sea el caso.
+Al tener un objetivo netamente educativo un requisito principal para poder registrarse es el poseer un correo válido con un dominio terminado en edu.co (Para esta primera etapa del proyecto solo se aceptará @mail.escuelaing.edu.co y @escuelaing.edu.co).
+
+Preguntando en un primer momento si el usuario es profesor o estudiante, se creará un perfil con diferentes caracteristicas según sea el caso. Teniendo una comunicación principalmente basada en texto se agrupará a los usuarios en diversas salas de estudio, a las cuales únicamente se podrá acceder si la materia correspondiente a la sala de estudio está siendo cursada actualmente o ha sido aprobada previamente.
 </p>
 
    <h2>Descripción</h2>
-<p align="justify"> U-Cord será una plataforma de comunicación entre usuarios en tiempo real en el que puedes hacer parte de grupos de estudio, tanto como tutor o aprendiz.
+<p align="justify"> U-Cord será una plataforma de comunicación entre usuarios en tiempo real en el que puedes hacer parte de grupos de estudio, tanto como tutor o aprendíz.
 Facilitando la comunicación incluso con aquellas personas con las que tu horario no es del todo compatible, aprovechando las nuevas formas de conectarse que se han adoptado últimamente.
+
 En la vida de los estudiantes muy seguramente se han generado dudas acerca de los temas vistos justo después de las clases o en horarios fuera de lo común, pero que no son capaces de preguntar ya sea por pena o que no se sepa a quien acudir, pues U-Cord es la solución a ese tipo de dudas, pues tanto profesores como otros estudiantes pueden aportar libremente al debate generado.
+
+Posicionando a U-Cord como una valiosa fuente de conocimiento universitario al alcance de aquellos que lo necesiten, en corto plazo destinada a ser una plataforma de uso exclusivo de la Escuela Colombiana de Ingeniería Julio Garavito, en unos años estar disponibles para cualquier universidad colombiana interesada.
 </p>
 
 
 <h2> ¿Qué ofrece U-Cord? </h2>
 
 1. 📚 Entrar a canales de materias que estés viendo.
-2. ❗️ Apoyar a compañeros de materias que ya hayas aprobado.
-3. Obtener reconocimientos entre tus compañeros.
+2. 🗣 Apoyar a compañeros de materias que ya hayas aprobado.
+3. 📚 Obtener reconocimientos entre tus compañeros.
 4. 🗣 Aportar con tus apuntes o soluciones a problemas de los demás.
 5. 🎉Personalizar tu perfil.
 
