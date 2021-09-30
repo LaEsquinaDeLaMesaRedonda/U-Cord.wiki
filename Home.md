@@ -34,6 +34,16 @@ Posicionando a U-Cord como una valiosa fuente de conocimiento universitario al a
 4. 🗣 Aportar con tus apuntes o soluciones a problemas de los demás.
 5. 🎉Personalizar tu perfil.
 
+<h2>Sistema de integración continua</h2>
+
+[![CircleCI](https://circleci.com/gh/LaEsquinaDeLaMesaRedonda/U-Cord/tree/main.svg?style=svg)](https://circleci.com/gh/LaEsquinaDeLaMesaRedonda/U-Cord/tree/main)
+
+<h2>Calidad de codigo</h2>
+
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/3794beef2b934b40a332481535937027)](https://www.codacy.com/gh/LaEsquinaDeLaMesaRedonda/U-Cord/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=LaEsquinaDeLaMesaRedonda/U-Cord&amp;utm_campaign=Badge_Grade)
+
+# Arquitectura y diseño
+
 <h2>Historias de usuario.</h2>
 
 <details>
@@ -119,6 +129,24 @@ PARA PODER conocer las inquietudes de mis estudiantes.
 
 </details>
 </div>
+
+## Diagrama entidad relación
+
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaEntidadesExtendido.jpg" width="70%"> 
+
+## Diagrama de clases
+
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaDeClases.jpg" width="70%"> 
+
+## Diagrama de componentes
+
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaDeComponentes.jpg" width="70%"> 
+
+## Mockups
+
+[Mockups](https://miro.com/app/board/o9J_lwdzg9k=/)
+
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/U-Cord.jpg" width="70%"> 
 
 ## Integrantes.
 
